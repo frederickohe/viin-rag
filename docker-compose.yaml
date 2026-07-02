@@ -4,7 +4,7 @@
 #   docker compose up -d --build
 #
 # Shared network bootstrap (from systems/): .\setup-networks.ps1
-# Autobus backend reaches the API at RAG_SERVICE_URL=http://greenbrain_rag_api:8088
+# Viin backend reaches the API at RAG_SERVICE_URL=http://greenbrain_rag_api:8088
 
 services:
   qdrant:
@@ -54,7 +54,7 @@ services:
     environment:
       QDRANT_URL: ${QDRANT_URL:-http://qdrant:6333}
       EMBEDDINGS_BASE_URL: ${EMBEDDINGS_BASE_URL:-http://embeddings:80}
-      RAG_COLLECTION_NAME: ${RAG_COLLECTION_NAME:-autobus_conversations}
+      RAG_COLLECTION_NAME: ${RAG_COLLECTION_NAME:-viin_conversations}
       RAG_API_KEY: ${RAG_API_KEY:-change-me}
       VECTOR_SIZE: ${VECTOR_SIZE:-384}
       LOG_LEVEL: ${LOG_LEVEL:-info}
